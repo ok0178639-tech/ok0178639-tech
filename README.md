@@ -9,7 +9,7 @@ Robotics · Simulation & verification · Data-informed tasks · Web applications
 
 你好，我是 **stella星**。我的项目以机器人软件和仿真验证为主，也涉及公开数据分析、跨领域任务设计和交互式网页应用。我喜欢把一个想法整理成明确的目标、可运行的程序和可以检查的交付结果。
 
-在机器人方向，我使用 ROS 2、Nav2、MoveIt 2 和 Gazebo，实践室内动态避障、未知初始位姿下的导航、定位与 LiDAR 故障恢复，以及 Panda 机械臂抓取放置。我关注感知、坐标变换、规划、控制和状态验证如何真正连接起来，也参与移动机器人团队项目中的导航与安全恢复模块交付。
+在机器人方向，我使用 ROS 2、Nav2、MoveIt 2 和 Gazebo，实践室内动态避障、未知初始位姿下的导航、定位与 LiDAR 故障恢复，以及 Panda 机械臂抓取放置。我关注感知、坐标变换、规划、控制和状态验证如何真正连接起来，也开发了面向团队集成的纯 Python 二维导航与移动操作系统。
 
 在机器人之外，我尝试把世界银行公开经济指标、情景分析与物流需求规则结合，设计带安全约束的仿真任务；也制作了 **Moonveil（月影塔罗）** 网页应用，实践手机端交互、中文内容组织和 Render 部署。无论是机器人还是网页，我都重视运行环境、使用说明和交付材料，让项目便于理解、使用和复查。
 
@@ -66,7 +66,7 @@ Robotics · Simulation & verification · Data-informed tasks · Web applications
 | **定位异常与安全恢复** | 定位健康监测、安全停车、故障注入、恢复导航与可复现仿真测试 | [源码与结果](https://github.com/ok0178639-tech/ros2_nav2_localization_recovery_04) |
 | **LiDAR 中断安全恢复** | 移动机器人传感器故障、安全恢复任务材料、参考结果与操作录像 | [项目材料](https://github.com/ok0178639-tech/ros2-nav2-lidar-safety-recovery-9) |
 | **未知初始位姿导航** | 自动定位、基于观测的地图评估、Nav2 导航，以及接触监测与独立观测审计 | 私有项目存档，尚未公开 |
-| **移动机器人团队项目** | 导航与安全恢复仿真基础模块；仓库保留成员 B 的交付材料 | [团队交付](https://github.com/ok0178639-tech/robot-evo-member-b) |
+| **二维导航恢复与移动操作系统** | stella星开发的纯 Python 二维仿真：A* / Dijkstra、目标识别、搬运放置、故障恢复与自动评测，可供团队集成 | [源码交付包与说明](https://github.com/ok0178639-tech/robot-evo-member-b) |
 | **公开经济数据与人道物流任务设计** | 基于世界银行公开指标，组织6国、4项指标、2000—2023年数据；定义情景、需求映射与机器人安全约束。当前公开内容为任务材料与规范 | [数据与任务规范](https://github.com/ok0178639-tech/world-bank-ros2-humanitarian-logistics) |
 | **Moonveil · 月影塔罗** | 手机端抽牌、翻牌与中文解读；包含应用交付包、Render 部署配置与使用说明 | [应用与部署](https://github.com/ok0178639-tech/moonveil-tarot) |
 
