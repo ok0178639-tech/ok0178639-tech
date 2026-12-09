@@ -1,15 +1,19 @@
 <p align="center">
-  <img src="assets/header.svg" alt="Robotics software, simulation and verification" width="100%" />
+  <img src="assets/header.svg" alt="Robotics, simulation, data and web application portfolio" width="100%" />
 </p>
 
 # Hi, I'm @ok0178639-tech
 
-**机器人软件 · 移动导航 · 仿真与验证**  
-Robotics software · Autonomous navigation · Simulation & verification
+**机器人软件与工程验证｜数据分析与应用开发**<br />
+Robotics · Simulation & verification · Data-informed tasks · Web applications
 
-我围绕 ROS 2 构建机器人项目，关注从感知、规划到控制执行的完整流程。最近的实践包括移动机器人动态避障、传感器故障下的安全恢复，以及 Panda 机械臂抓取放置。
+你好，我是 **@ok0178639-tech**。我的项目以机器人软件和仿真验证为主，也涉及公开数据分析、跨领域任务设计和交互式网页应用。我喜欢把一个想法整理成明确的目标、可运行的程序和可以检查的交付结果。
 
-我重视工程结果能被复现和检查：除了演示，也保留测试用例、运行日志、原始状态和自动化验证脚本。
+在机器人方向，我使用 ROS 2、Nav2、MoveIt 2 和 Gazebo，实践室内动态避障、未知初始位姿下的导航、定位与 LiDAR 故障恢复，以及 Panda 机械臂抓取放置。我关注感知、坐标变换、规划、控制和状态验证如何真正连接起来，也参与移动机器人团队项目中的导航与安全恢复模块交付。
+
+在机器人之外，我尝试把世界银行公开经济指标、情景分析与物流需求规则结合，设计带安全约束的仿真任务；也制作了 **Moonveil（月影塔罗）** 网页应用，实践手机端交互、中文内容组织和 Render 部署。无论是机器人还是网页，我都重视运行环境、使用说明和交付材料，让项目便于理解、使用和复查。
+
+*I build ROS 2 robotics simulations and reproducible engineering tests, and explore data-informed task design and interactive web applications.*
 
 ## 项目画面
 
@@ -46,14 +50,14 @@ Robotics software · Autonomous navigation · Simulation & verification
 
 图片均来自项目实际运行界面。点击图片可进入对应仓库；完整结果与验证记录见项目文档。
 
-## 我在做什么
+## 我的实践方向
 
-- **移动机器人导航：** 基于 Nav2、TurtleBot3 和 Gazebo 搭建室内场景，处理动态障碍、路径规划与导航状态。
-- **故障检测与恢复：** 围绕 LiDAR 数据中断、定位异常、安全停车与恢复导航设计仿真测试。
-- **机械臂操作：** 使用 MoveIt 2、ros2_control 和 Panda，连接视觉观测、坐标变换、轨迹执行与物理放置验证。
-- **工程验证：** 采集接触事件、动作返回值和仿真状态，通过 Python、Bash 和结构化数据检查结果。
+- **机器人系统集成：** 移动机器人导航、机械臂操作，以及感知、TF、规划和控制接口的连接。
+- **可靠性与工程验证：** 故障注入、安全停车、恢复策略、接触监测、独立状态回读和可复现测试。
+- **数据与任务建模：** 整理公开数据、定义指标与情景，把数据转化为需求映射、约束和验收规则。
+- **交互应用与交付：** 网页交互、内容组织、部署配置，以及代码、文档、录像和结构化结果的整理。
 
-## 代表项目
+## 项目与仓库
 
 | 项目 | 主要内容 | 查看 |
 | :--- | :--- | :--- |
@@ -61,17 +65,22 @@ Robotics software · Autonomous navigation · Simulation & verification
 | **Panda 书本抓取放置** | 视觉观测、MoveIt 2 规划、原生物理附着、轨迹执行与独立放置验证 | [源码与运行证据](https://github.com/ok0178639-tech/ros2-panda-book-pick-place-v7) |
 | **定位异常与安全恢复** | 定位健康监测、安全停车、故障注入、恢复导航与可复现仿真测试 | [源码与结果](https://github.com/ok0178639-tech/ros2_nav2_localization_recovery_04) |
 | **LiDAR 中断安全恢复** | 移动机器人传感器故障、安全恢复任务材料、参考结果与操作录像 | [项目材料](https://github.com/ok0178639-tech/ros2-nav2-lidar-safety-recovery-9) |
+| **未知初始位姿导航** | 自动定位、基于观测的地图评估、Nav2 导航，以及接触监测与独立观测审计 | 私有项目存档，尚未公开 |
 | **移动机器人团队项目** | 导航与安全恢复仿真基础模块；仓库保留成员 B 的交付材料 | [团队交付](https://github.com/ok0178639-tech/robot-evo-member-b) |
+| **公开经济数据与人道物流任务设计** | 基于世界银行公开指标，组织6国、4项指标、2000—2023年数据；定义情景、需求映射与机器人安全约束。当前公开内容为任务材料与规范 | [数据与任务规范](https://github.com/ok0178639-tech/world-bank-ros2-humanitarian-logistics) |
+| **Moonveil · 月影塔罗** | 手机端抽牌、翻牌与中文解读；包含应用交付包、Render 部署配置与使用说明 | [应用与部署](https://github.com/ok0178639-tech/moonveil-tarot) |
 
-**近期实践：Panda 书本抓取放置。** 使用 ROS 2 Jazzy、MoveIt 2 和 Gazebo，打通检测、抓取、移动、释放和独立状态回读；保留干净构建与独立场景复跑记录。源码、提交材料与评测依赖现已公开，可从上表进入查看。
+本主页的介绍、项目图片和展示资源保存在 [个人主页仓库](https://github.com/ok0178639-tech/ok0178639-tech)。
 
 ## 可以查看的结果
 
 - **10/10 导航成功：** 动态避障项目的冻结仿真批次中，10组正式用例均返回成功，机器人与移动障碍物的接触记录均为0。[逐例数据](https://github.com/ok0178639-tech/ros2-gazebo-dynamic-navigation/blob/main/results/final_batch_20261028-104143/summary.json)
+- **4/4 定位恢复场景通过：** 覆盖正常导航、错误初始位姿、LiDAR 短暂中断和机器人位移；公开批次均完成导航，且未记录到定位不可信期间的运动样本。[结果与测试条件](https://github.com/ok0178639-tech/ros2_nav2_localization_recovery_04/blob/main/docs/RESULTS.md)
+- **Panda 操作保留两轮运行证据：** 抓取、搬运、释放后独立回读，以及干净构建和独立场景复跑，均保留原始记录与本地检查结果。[检查汇总](https://github.com/ok0178639-tech/ros2-panda-book-pick-place-v7/blob/main/submission/PACKAGED_VERIFICATION.json)
 - **验证监测链路确实能发现碰撞：** 单独构造接触正对照，记录到2,099条接触样本，系统正确判定该用例失败。[原始结果](https://github.com/ok0178639-tech/ros2-gazebo-dynamic-navigation/blob/main/results/contact_sensor_positive_control/99_contact_sensor_positive_control_20261027-202613/result.json)
 - **保留工程证据：** 项目包含构建与运行脚本、配置、机器可读结果，以及 Gazebo / RViz 可视化记录，方便复查和复现。
 
-以上为指定场景下的仿真实验结果；动态避障批次采用已知初始位姿与 Gazebo 里程计定位。测试条件和结果解释见项目文档。
+上述机器人结果来自指定场景下的仿真实验与本地验证；动态避障批次采用已知初始位姿与 Gazebo 里程计定位。测试条件和结果解释见各项目文档。
 
 ## 常用工具
 
@@ -81,9 +90,10 @@ Robotics software · Autonomous navigation · Simulation & verification
 | 仿真与可视化 | Gazebo Harmonic · RViz2 · TurtleBot3 · Panda |
 | 开发与自动化 | Python · C++ · Bash · PowerShell · Git · colcon |
 | 环境与数据 | Ubuntu 24.04 · WSL2 · URDF / SDF / Xacro · YAML · JSON / CSV |
+| 数据与应用实践 | 公开指标整理 · 情景与需求映射 · 网页交互 · Render 部署 |
 
 ## 交流方向
 
-欢迎围绕 **ROS 2 开发、移动机器人导航、机器人仿真、故障恢复和自动化验证** 交流，也愿意讨论相关项目合作与岗位机会。
+欢迎围绕 **机器人软件开发、导航与操作、仿真测试、数据应用和网页产品** 交流，也愿意讨论相关项目合作与岗位机会。
 
 可以通过公开项目的 Issues 联系我。
