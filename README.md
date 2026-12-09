@@ -23,10 +23,12 @@ Robotics software · Autonomous navigation · Simulation & verification
 | 项目 | 主要内容 | 查看 |
 | :--- | :--- | :--- |
 | **室内动态避障仿真** | ROS 2 Jazzy + Nav2 + Gazebo；10组场景测试、接触传感器验证和可复现运行脚本 | [源码与说明](https://github.com/ok0178639-tech/ros2-gazebo-dynamic-navigation) · [结果报告](https://github.com/ok0178639-tech/ros2-gazebo-dynamic-navigation/blob/main/FINAL_REPORT_2026-10-28.md) |
+| **Panda 书本抓取放置** | 视觉观测、MoveIt 2 规划、原生物理附着、轨迹执行与独立放置验证 | [源码与运行证据](https://github.com/ok0178639-tech/ros2-panda-book-pick-place-v7) |
+| **定位异常与安全恢复** | 定位健康监测、安全停车、故障注入、恢复导航与可复现仿真测试 | [源码与结果](https://github.com/ok0178639-tech/ros2_nav2_localization_recovery_04) |
 | **LiDAR 中断安全恢复** | 移动机器人传感器故障、安全恢复任务材料、参考结果与操作录像 | [项目材料](https://github.com/ok0178639-tech/ros2-nav2-lidar-safety-recovery-9) |
 | **移动机器人团队项目** | 导航与安全恢复仿真基础模块；仓库保留成员 B 的交付材料 | [团队交付](https://github.com/ok0178639-tech/robot-evo-member-b) |
 
-**近期实践：Panda 书本抓取放置。** 使用 ROS 2 Jazzy、MoveIt 2 和 Gazebo，打通检测、抓取、移动、释放和独立状态回读；保留干净构建与独立场景复跑记录。该项目源码及评测材料目前存放在私有仓库。
+**近期实践：Panda 书本抓取放置。** 使用 ROS 2 Jazzy、MoveIt 2 和 Gazebo，打通检测、抓取、移动、释放和独立状态回读；保留干净构建与独立场景复跑记录。源码、提交材料与评测依赖现已公开，可从上表进入查看。
 
 ## 可以查看的结果
 
