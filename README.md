@@ -5,15 +5,17 @@
 # Hi, I'm stella星
 
 **机器人软件与工程验证｜数据分析与应用开发**<br />
-Robotics · Simulation & verification · Data-informed tasks · Web applications
+Robotics · Simulation & verification · Bounded policy improvement · Data & web
 
 你好，我是 **stella星**。我的项目以机器人软件和仿真验证为主，也涉及公开数据分析、跨领域任务设计和交互式网页应用。我喜欢把一个想法整理成明确的目标、可运行的程序和可以检查的交付结果。
 
 在机器人方向，我使用 ROS 2、Nav2、MoveIt 2 和 Gazebo，实践室内动态避障、未知初始位姿下的导航、定位与 LiDAR 故障恢复，以及 Panda 机械臂抓取放置。我关注感知、坐标变换、规划、控制和状态验证如何真正连接起来，也开发了面向团队集成的纯 Python 二维导航与移动操作系统。
 
+在二维仿真项目中，我实现了跨任务经验记忆，以及有限参数空间内的自动候选策略筛选。我关注如何把运行记录用于后续策略调整，并通过安全检查、留出场景验证和发布回滚管理改动。这是我探索自我改进系统的工程起点。
+
 在机器人之外，我尝试把世界银行公开经济指标、情景分析与物流需求规则结合，设计带安全约束的仿真任务；也制作了 **Moonveil（月影塔罗）** 网页应用，实践手机端交互、中文内容组织和 Render 部署。无论是机器人还是网页，我都重视运行环境、使用说明和交付材料，让项目便于理解、使用和复查。
 
-*I build ROS 2 robotics simulations and reproducible engineering tests, and explore data-informed task design and interactive web applications.*
+*I build robotics simulations and reproducible engineering tests, with practical work on experience transfer and bounded policy optimization. I also explore data-informed task design and interactive web applications.*
 
 ## 项目画面
 
@@ -54,6 +56,7 @@ Robotics · Simulation & verification · Data-informed tasks · Web applications
 
 - **机器人系统集成：** 移动机器人导航、机械臂操作，以及感知、TF、规划和控制接口的连接。
 - **可靠性与工程验证：** 故障注入、安全停车、恢复策略、接触监测、独立状态回读和可复现测试。
+- **经验驱动的策略改进：** 跨任务记忆、有限参数空间的候选筛选、历史失败驱动的场景生成，以及策略发布与回滚检查。
 - **数据与任务建模：** 整理公开数据、定义指标与情景，把数据转化为需求映射、约束和验收规则。
 - **交互应用与交付：** 网页交互、内容组织、部署配置，以及代码、文档、录像和结构化结果的整理。
 
@@ -64,13 +67,28 @@ Robotics · Simulation & verification · Data-informed tasks · Web applications
 | **室内动态避障仿真** | ROS 2 Jazzy + Nav2 + Gazebo；10组场景测试、接触传感器验证和可复现运行脚本 | [源码与说明](https://github.com/ok0178639-tech/ros2-gazebo-dynamic-navigation) · [结果报告](https://github.com/ok0178639-tech/ros2-gazebo-dynamic-navigation/blob/main/FINAL_REPORT_2026-10-28.md) |
 | **Panda 书本抓取放置** | 视觉观测、MoveIt 2 规划、原生物理附着、轨迹执行与独立放置验证 | [源码与运行证据](https://github.com/ok0178639-tech/ros2-panda-book-pick-place-v7) |
 | **定位异常与安全恢复** | 定位健康监测、安全停车、故障注入、恢复导航与可复现仿真测试 | [源码与结果](https://github.com/ok0178639-tech/ros2_nav2_localization_recovery_04) |
-| **LiDAR 中断安全恢复** | 移动机器人传感器故障、安全恢复任务材料、参考结果与操作录像 | [项目材料](https://github.com/ok0178639-tech/ros2-nav2-lidar-safety-recovery-9) |
+| **LiDAR 时间戳与导航安全门** | 基于 Nav2 公开问题分析扫描时间戳异常和代价地图不可用，验证指令拦截、健康基线与恢复放行条件 | [项目材料](https://github.com/ok0178639-tech/ros2-nav2-lidar-safety-recovery-9) |
 | **未知初始位姿导航** | 自动定位、基于观测的地图评估、Nav2 导航，以及接触监测与独立观测审计 | 私有项目存档，尚未公开 |
-| **二维导航恢复与移动操作系统** | stella星开发的纯 Python 二维仿真：A* / Dijkstra、目标识别、搬运放置、故障恢复与自动评测，可供团队集成 | [源码交付包与说明](https://github.com/ok0178639-tech/robot-evo-member-b) |
+| **二维导航恢复与移动操作系统** | stella星开发的纯 Python 二维仿真：导航与搬运、故障恢复、跨任务经验迁移、候选策略筛选及安全回归验证 | [源码交付包与说明](https://github.com/ok0178639-tech/robot-evo-member-b) |
 | **公开经济数据与人道物流任务设计** | 基于世界银行公开指标，组织6国、4项指标、2000—2023年数据；定义情景、需求映射与机器人安全约束。当前公开内容为任务材料与规范 | [数据与任务规范](https://github.com/ok0178639-tech/world-bank-ros2-humanitarian-logistics) |
 | **Moonveil · 月影塔罗** | 手机端抽牌、翻牌与中文解读；包含应用交付包、Render 部署配置与使用说明 | [应用与部署](https://github.com/ok0178639-tech/moonveil-tarot) |
 
 本主页的介绍、项目图片和展示资源保存在 [个人主页仓库](https://github.com/ok0178639-tech/ok0178639-tech)。
+
+## 自我改进相关实践
+
+这部分主要来自我的二维导航项目，已实现的机制包括：
+
+| 机制 | 当前实现 |
+| :--- | :--- |
+| **跨任务经验迁移** | 从运行记录保存空间、时间、故障语义和任务情景信息，在后续任务中调整安全半径、连续有效扫描要求和重规划检查。 |
+| **有约束的自动策略优化** | 在预设参数空间生成候选，先比较训练场结果，再用不同种子和地图方向的留出场景检查；安全不退化且达到改进门槛才保留。 |
+| **历史失败驱动的场景生成** | 按已有失败类型和预定义扰动规则生成障碍、噪声、阻断等困难场景，用于检查策略薄弱环节。 |
+| **策略启用与回滚验证** | 用固定、随机和极端场景检查候选策略，验证通过后的启用，以及候选失败时保留旧策略。 |
+
+我将这些实现定位为**经验驱动的、有边界的策略改进**。我关注自我改进智能体和递归自我改进（RSI），目前的候选生成规则、搜索范围和评测门槛仍由开发者定义；尚未证明系统能自主改进这些改进机制本身。
+
+[查看实现与证据对应说明](docs/self-improvement.md)
 
 ## 可以查看的结果
 
@@ -94,6 +112,6 @@ Robotics · Simulation & verification · Data-informed tasks · Web applications
 
 ## 交流方向
 
-欢迎围绕 **机器人软件开发、导航与操作、仿真测试、数据应用和网页产品** 交流，也愿意讨论相关项目合作与岗位机会。
+欢迎围绕 **机器人软件开发、经验迁移与策略优化、导航与操作、仿真测试、数据应用和网页产品** 交流，也愿意讨论相关项目合作与岗位机会。
 
 可以通过公开项目的 Issues 联系我。
