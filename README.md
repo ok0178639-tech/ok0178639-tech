@@ -11,6 +11,41 @@ Robotics software · Autonomous navigation · Simulation & verification
 
 我重视工程结果能被复现和检查：除了演示，也保留测试用例、运行日志、原始状态和自动化验证脚本。
 
+## 项目画面
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/ok0178639-tech/ros2-gazebo-dynamic-navigation">
+        <img src="https://raw.githubusercontent.com/ok0178639-tech/ros2-gazebo-dynamic-navigation/eb3af013b22cc21af09bc254da6c1cb553762e3f/evidence/gui/gazebo_dynamic_scene.png" alt="Gazebo 中的室内走廊、机器人与动态障碍仿真场景" width="100%" />
+      </a>
+      <br /><strong>Gazebo · 室内动态避障场景</strong><br />机器人、走廊与障碍物的仿真环境。
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/ok0178639-tech/ros2-gazebo-dynamic-navigation">
+        <img src="https://raw.githubusercontent.com/ok0178639-tech/ros2-gazebo-dynamic-navigation/eb3af013b22cc21af09bc254da6c1cb553762e3f/evidence/gui/rviz_navigation_lidar_path.png" alt="RViz 中的导航地图、激光观测、代价地图与规划路径" width="100%" />
+      </a>
+      <br /><strong>RViz · 导航与激光观测</strong><br />查看地图、代价地图和机器人规划路径。
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/ok0178639-tech/ros2-panda-book-pick-place-v7">
+        <img src="assets/panda-start.png" alt="Panda 机械臂与书架、红色目标书本的初始仿真场景" width="100%" />
+      </a>
+      <br /><strong>Panda · 抓取前场景</strong><br />机械臂、书架与红色目标书本。
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/ok0178639-tech/ros2-panda-book-pick-place-v7">
+        <img src="assets/panda-placement.png" alt="Panda 抓取放置项目实际运行录像中的放置后场景" width="100%" />
+      </a>
+      <br /><strong>Panda · 放置后场景</strong><br />来自实际 Gazebo 运行录像的末尾画面。
+    </td>
+  </tr>
+</table>
+
+图片均来自项目实际运行界面。点击图片可进入对应仓库；完整结果与验证记录见项目文档。
+
 ## 我在做什么
 
 - **移动机器人导航：** 基于 Nav2、TurtleBot3 和 Gazebo 搭建室内场景，处理动态障碍、路径规划与导航状态。
