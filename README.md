@@ -2,12 +2,12 @@
   <img src="assets/header.svg" alt="Robotics, simulation, data and web application portfolio" width="100%" />
 </p>
 
-# Hi, I'm @ok0178639-tech
+# Hi, I'm stella星
 
 **机器人软件与工程验证｜数据分析与应用开发**<br />
 Robotics · Simulation & verification · Data-informed tasks · Web applications
 
-你好，我是 **@ok0178639-tech**。我的项目以机器人软件和仿真验证为主，也涉及公开数据分析、跨领域任务设计和交互式网页应用。我喜欢把一个想法整理成明确的目标、可运行的程序和可以检查的交付结果。
+你好，我是 **stella星**。我的项目以机器人软件和仿真验证为主，也涉及公开数据分析、跨领域任务设计和交互式网页应用。我喜欢把一个想法整理成明确的目标、可运行的程序和可以检查的交付结果。
 
 在机器人方向，我使用 ROS 2、Nav2、MoveIt 2 和 Gazebo，实践室内动态避障、未知初始位姿下的导航、定位与 LiDAR 故障恢复，以及 Panda 机械臂抓取放置。我关注感知、坐标变换、规划、控制和状态验证如何真正连接起来，也参与移动机器人团队项目中的导航与安全恢复模块交付。
 
