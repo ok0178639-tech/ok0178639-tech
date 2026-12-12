@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="260" viewBox="0 0 1200 260" role="img" aria-labelledby="title desc">
-  <title id="title">Robotics simulation and safety verification</title>
-  <desc id="desc">Dark blue banner with a robot navigation path and a stylized robot arm.</desc>
+  <title id="title">Robotics, Agents and Safe Self-Improvement</title>
+  <desc id="desc">Robotics simulations, experiment-driven agents and bounded self-improvement research, illustrated with a navigation path and robot arm.</desc>
   <defs>
     <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1">
       <stop offset="0" stop-color="#0f172a"/>
@@ -13,10 +13,10 @@
   <rect width="1200" height="260" rx="18" fill="url(#bg)"/>
   <rect width="1200" height="260" rx="18" fill="url(#grid)"/>
   <rect x="48" y="48" width="5" height="154" rx="2" fill="#5eead4"/>
-  <text x="76" y="78" fill="#5eead4" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="600" letter-spacing="3">BUILD · SIMULATE · VERIFY</text>
-  <text x="74" y="134" fill="#f8fafc" font-family="Segoe UI, Arial, sans-serif" font-size="43" font-weight="700">Robotics &amp; Verification</text>
-  <text x="76" y="174" fill="#cbd5e1" font-family="Segoe UI, Arial, sans-serif" font-size="20">Navigation / Manipulation / Safety Testing</text>
-  <text x="76" y="210" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="15">ROS 2  ·  Python  ·  Engineering Verification</text>
+  <text x="76" y="68" fill="#5eead4" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="600" letter-spacing="3">BUILD · TEST · LEARN</text>
+  <text x="74" y="124" fill="#f8fafc" font-family="Segoe UI, Arial, sans-serif" font-size="44" font-weight="700">Robotics · Agents</text>
+  <text x="76" y="169" fill="#cbd5e1" font-family="Segoe UI, Arial, sans-serif" font-size="28">Safe Self-Improvement</text>
+  <text x="76" y="210" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="16">ROS 2  /  Simulation  /  Bounded Search  /  Verification</text>
   <g fill="none" stroke-linecap="round" stroke-linejoin="round">
     <path d="M778 202 C810 202 800 140 848 140 S878 64 934 64" stroke="#5eead4" stroke-width="3" stroke-dasharray="6 8" opacity="0.8"/>
     <circle cx="778" cy="202" r="7" fill="#5eead4" stroke="#5eead4"/>
